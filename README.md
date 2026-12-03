@@ -1,9 +1,5 @@
 # Grounded DI Replay Certificate Registry
 
-**#Int1100 #NYCAI #DeterministicAI #AIReplay**
-
-New York City's proposed [Introduction 1100-2026](https://legistar.council.nyc.gov/LegislationDetail.aspx?GUID=A927E066-C669-4F66-8E5A-4B610FA321E5&ID=8239233), previously T2026-2602, illustrates why repeatability is part of the AI conversation. The bill defines determinism as a model's ability to always produce the exact same output from the exact same input and includes determinism among topics for third-party assessment. It does not expressly require every model to produce identical outputs. As of November 15, 2026, the bill is in committee.
-
 **See how a decision was made—and check it again.**
 
 This registry collects Grounded DI demonstrations of replayable decisions and controlled actions. In these examples, *replay* means running a documented calculation or decision again using the specified inputs, rules, code, and conditions, then comparing the result with the recorded reference. The records identify the inputs, decisions, tests, outputs, and SHA-256 file hashes available for each demonstration.
@@ -520,3 +516,4 @@ Two fresh runs matched seven frozen artifacts; seven mutation and tampering cont
 ## Nitrate threshold screening — corrected local replay (November 4, 2026)
 
 [Demonstration, source and tests](demos/2026-11-04-nitrate-screening-replay/README.md) — A fictional nitrate screening fixture uses a published EPA table value. Two fresh local processes reproduced the frozen v2 result; 12 tests passed. The record preserves an earlier input-binding gap and states source and trust limitations. This is not a water-safety or regulatory compliance determination.
+
